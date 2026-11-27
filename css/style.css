@@ -31,6 +31,27 @@ body {
   padding: 0 20px;
 }
 
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.lang-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  border-color: var(--accent);
+}
+
 /* Header */
 .site-header {
   position: sticky;
@@ -141,6 +162,13 @@ body {
 
 .desc {
   color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.note {
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 500;
   margin-bottom: 24px;
 }
 

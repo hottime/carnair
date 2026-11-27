@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CARNAIR | 플라잉카·UAM 모빌리티 허브</title>
-  <!-- SSL(HTTPS) 환경 기준 상대/절대 경로 사용 -->
+  <title data-i18n="pageTitle">CARNAIR | Flying Car &amp; UAM Mobility Hub</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <img src="assets/logo.png" alt="CARNAIR 로고" class="brand-logo" />
+        <img src="assets/logo.png" alt="CARNAIR Logo" class="brand-logo" />
         <span class="brand-title">CARNAIR</span>
       </a>
       <nav class="nav">
-        <a href="#focus">집중 분야</a>
-        <a href="#qna">문답·기고</a>
+        <a href="#focus" data-i18n="navFocus">Focus Areas</a>
+        <a href="#qna" data-i18n="navQna">Q&amp;A &amp; Posts</a>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">KO</button>
       </nav>
     </div>
   </header>
@@ -24,30 +24,30 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <h1>CARNAIR 모빌리티 허브</h1>
-        <p class="lead">플라잉카 · 드론카 · eVTOL · UAM 정보 공유 및 사업자·연구자 소통 공간</p>
+        <h1 data-i18n="heroTitle">CARNAIR Mobility Hub</h1>
+        <p class="lead" data-i18n="heroLead">Flying cars, drone cars, eVTOL, and UAM insights for operators and researchers</p>
         <div class="hero-actions">
-          <a href="#qna" class="btn btn-primary">문답 및 기고 남기기</a>
-          <a href="#focus" class="btn btn-secondary">집중 분야 보기</a>
+          <a href="#qna" class="btn btn-primary" data-i18n="ctaQna">Post Q&amp;A or Contribution</a>
+          <a href="#focus" class="btn btn-secondary" data-i18n="ctaFocus">Explore Focus Areas</a>
         </div>
       </div>
     </section>
 
     <section id="focus" class="section">
       <div class="container">
-        <h2>핵심 집중 분야</h2>
+        <h2 data-i18n="focusHeading">Core Focus Areas</h2>
         <div class="grid">
           <article class="card">
-            <h3>플라잉카 &amp; 드론카</h3>
-            <p>주행·비행 겸용 기체, 시험비행 및 상용화 동향</p>
+            <h3 data-i18n="card1Title">Flying Cars &amp; Drone Cars</h3>
+            <p data-i18n="card1Desc">Road-air dual vehicles, flight testing, and commercialization trends</p>
           </article>
           <article class="card">
-            <h3>eVTOL &amp; UAM 인프라</h3>
-            <p>수직이착륙기, 버티포트, 관제·인증 생태계</p>
+            <h3 data-i18n="card2Title">eVTOL &amp; UAM Infrastructure</h3>
+            <p data-i18n="card2Desc">Vertical takeoff aircraft, vertiports, airspace control, and certification</p>
           </article>
           <article class="card">
-            <h3>사업자 협업 &amp; 기고</h3>
-            <p>관련 기업·개발사·연구자 보도자료 및 질의응답</p>
+            <h3 data-i18n="card3Title">Industry Collaboration &amp; Posts</h3>
+            <p data-i18n="card3Desc">Press releases, technical notes, and inquiries from companies and researchers</p>
           </article>
         </div>
       </div>
@@ -55,8 +55,13 @@
 
     <section id="qna" class="section section-alt">
       <div class="container">
-        <h2>문답 &amp; 기고 게시판 (giscus)</h2>
-        <p class="desc">GitHub 계정으로 질문, 협업 문의, 기고 내용을 남길 수 있습니다.</p>
+        <h2 data-i18n="qnaHeading">Q&amp;A &amp; Contributions (giscus)</h2>
+        <p class="desc" data-i18n="qnaDesc">Sign in with a GitHub account to ask questions, collaborate, or submit notes.</p>
+        <p class="note" data-i18n="qnaNote">For related information, page updates and comments are all welcome. (Excluding spam)</p>
+
+        <div id="giscus-wrapper" class="giscus-box">
+
+
 
         <!-- giscus 위젯 컨테이너 (https://giscus.app 에서 생성한 값으로 교체) -->
         <div id="giscus-wrapper" class="giscus-box">
